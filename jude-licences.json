@@ -1,6 +1,6 @@
 {
  "format": "jude-registre-licences-1",
- "contenu": "{\"type\":\"registre-licences\",\"app\":\"fr.cabinet.comptarzon\",\"numero\":3,\"emis\":\"2026-12-09T13:55:57.038Z\",\"emises\":[\"02c8558a31d44aaf34b43eb37b7fe6079c1197a06a3b7400ad181ca5d3f1f73c\",\"6905638ce580906bab5245bfd65d3309df9344693777fef12909a9f1b1fbe8d4\"],\"revoquees\":[\"6905638ce580906bab5245bfd65d3309df9344693777fef12909a9f1b1fbe8d4\"]}",
- "signature": "17x5N6N63IzVtpy2M7bBviNEkdXXENeJSMWcuCpxxVhlghKYmmTDtY4nZeqyKoOsndUFV16eALD+SMHU6FFlAQ==",
+ "contenu": "{\"type\":\"registre-licences\",\"app\":\"fr.cabinet.comptarzon\",\"numero\":4,\"emis\":\"2026-12-09T13:56:40.193Z\",\"emises\":[\"02c8558a31d44aaf34b43eb37b7fe6079c1197a06a3b7400ad181ca5d3f1f73c\",\"6905638ce580906bab5245bfd65d3309df9344693777fef12909a9f1b1fbe8d4\",\"c997c7b0c856a74e87ffdd70e584f58360c28160325cce3d632763848204a0dd\"],\"revoquees\":[\"6905638ce580906bab5245bfd65d3309df9344693777fef12909a9f1b1fbe8d4\"]}",
+ "signature": "nXYiIvcyzUAq+H+0b8zfgcsxrY69/FnyknhkVEeTs4xtv/qWTHwYPeGqhogJ18q1XzD63kUr0Gzfa5mmIZOxBQ==",
  "cle": "C642 E22A 2E77 CAA1"
 }
