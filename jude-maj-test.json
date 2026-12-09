@@ -1,0 +1,6 @@
+{
+ "format": "jude-manifeste-1",
+ "contenu": "{\"app\":\"fr.cabinet.comptarzon\",\"canal\":\"test\",\"numero\":1,\"emis\":\"2026-12-09T10:06:02.633Z\",\"expire\":\"2027-03-09T10:06:02.633Z\",\"version\":\"1.0.48\",\"nom\":\"JUDE-1.0.48.judemaj\",\"sha256\":\"5d85ce1b21be060f43559b81393ed98c72ebb3107b30d63e00b48f05ca058322\",\"taille\":264576995,\"url\":\"https://github.com/valentinproy-code/jude-versions/releases/download/v1.0.48/JUDE-1.0.48.judemaj\",\"notes\":\"CF note\",\"versionMinimale\":\"1.0.40\",\"retirees\":[]}",
+ "signature": "AylRRGZ4+u+8JDBvTz0nA8ib0ZgOlQ+1LVjx5nOYgdqTAtM9RCdi2lNMxbfi2FvFB5GxyDF3Kj1TnRk5BzUvBQ==",
+ "cle": "C642 E22A 2E77 CAA1"
+}
