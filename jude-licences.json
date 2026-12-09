@@ -1,0 +1,6 @@
+{
+ "format": "jude-registre-licences-1",
+ "contenu": "{\"type\":\"registre-licences\",\"app\":\"fr.cabinet.comptarzon\",\"numero\":1,\"emis\":\"2026-12-09T12:41:46.142Z\",\"emises\":[\"02c8558a31d44aaf34b43eb37b7fe6079c1197a06a3b7400ad181ca5d3f1f73c\"],\"revoquees\":[]}",
+ "signature": "tZLcIfSRr4v69+M3pa+IyxokSvrA9sqBYcwFL+exYHA9a3EvEc44nUSofT1FyYNHF+OtfpofbTNptJk9ihFbCQ==",
+ "cle": "C642 E22A 2E77 CAA1"
+}
