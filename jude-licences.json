@@ -1,6 +1,6 @@
 {
  "format": "jude-registre-licences-1",
- "contenu": "{\"type\":\"registre-licences\",\"app\":\"fr.cabinet.comptarzon\",\"numero\":5,\"emis\":\"2026-12-10T11:06:48.183Z\",\"emises\":[\"02c8558a31d44aaf34b43eb37b7fe6079c1197a06a3b7400ad181ca5d3f1f73c\",\"0a6d63e9421c72df9a30e7d74002ddb9ea7415077c1207969ed7a67228cdd68e\",\"6905638ce580906bab5245bfd65d3309df9344693777fef12909a9f1b1fbe8d4\",\"c997c7b0c856a74e87ffdd70e584f58360c28160325cce3d632763848204a0dd\"],\"revoquees\":[\"6905638ce580906bab5245bfd65d3309df9344693777fef12909a9f1b1fbe8d4\"]}",
- "signature": "2w4DSojzH78Bpwlby0QisVBJCBspLNpB3nYO9HqthPw2eCYNIsihzfcjqqUHEVW1nSJP5jzeHEUmjKaQv+BICw==",
+ "contenu": "{\"type\":\"registre-licences\",\"app\":\"fr.cabinet.comptarzon\",\"numero\":6,\"emis\":\"2026-12-10T11:41:57.005Z\",\"emises\":[\"02c8558a31d44aaf34b43eb37b7fe6079c1197a06a3b7400ad181ca5d3f1f73c\",\"0a6d63e9421c72df9a30e7d74002ddb9ea7415077c1207969ed7a67228cdd68e\",\"0f1032411fb21a77c4db0e2071aea580e7668e7593a261d08185d5f06df5ab45\",\"6905638ce580906bab5245bfd65d3309df9344693777fef12909a9f1b1fbe8d4\",\"c997c7b0c856a74e87ffdd70e584f58360c28160325cce3d632763848204a0dd\"],\"revoquees\":[\"6905638ce580906bab5245bfd65d3309df9344693777fef12909a9f1b1fbe8d4\"]}",
+ "signature": "t3fiLaYTyGRkq1Wd8XqwytHgpI7j0BbzP+DGCy8XovBgoMA4ixTFNvAtspIqv7tLpZ4hcdbgM4y/aD6bPoBuBQ==",
  "cle": "C642 E22A 2E77 CAA1"
 }
