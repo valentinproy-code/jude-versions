@@ -1,6 +1,6 @@
 {
  "format": "jude-manifeste-1",
- "contenu": "{\"app\":\"fr.cabinet.comptarzon\",\"canal\":\"tous\",\"numero\":10,\"emis\":\"2026-12-16T10:57:55.070Z\",\"expire\":\"2027-03-16T10:57:55.070Z\",\"version\":\"1.0.60\",\"nom\":\"JUDE-1.0.60.judemaj\",\"sha256\":\"f5259ad9a6af95887dc0cffb8415eaab797ce2b910b9f59ebf99fba4a995f10f\",\"taille\":264604385,\"url\":\"https://github.com/valentinproy-code/jude-versions/releases/download/v1.0.60/JUDE-1.0.60.judemaj\",\"notes\":\"correction échéancier urssaf\",\"versionMinimale\":\"1.0.40\",\"retirees\":[]}",
- "signature": "ad7sh503ccpoECbXqJpNXNR9SN1hVzjOTfC981192bG7cFpwg2hFQeFyOQczM3DKg1643rnHYu3+QcBzZYTyDQ==",
+ "contenu": "{\"app\":\"fr.cabinet.comptarzon\",\"canal\":\"tous\",\"numero\":11,\"emis\":\"2026-12-16T15:56:05.294Z\",\"expire\":\"2027-03-16T15:56:05.294Z\",\"version\":\"1.1.0\",\"nom\":\"JUDE-1.1.0.judemaj\",\"sha256\":\"d35a46fd867334afa63b9543f0d80f39614704b9f5055b50a7919cff1c54c3f6\",\"taille\":264604776,\"url\":\"https://github.com/valentinproy-code/jude-versions/releases/download/v1.1.0/JUDE-1.1.0.judemaj\",\"notes\":\"mise à jour graphique\",\"versionMinimale\":\"1.0.40\",\"retirees\":[]}",
+ "signature": "/rsJJlIytJ3ZSqZ0S1f2IqVBpVwY9I+koL+rjgHiQmzgddsmfKSBY9OpxqQA/gMWrvSzDq/Xi1NQHuDj+pDRBg==",
  "cle": "C642 E22A 2E77 CAA1"
 }
