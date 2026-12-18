@@ -1,6 +1,6 @@
 {
  "format": "jude-manifeste-1",
- "contenu": "{\"app\":\"fr.cabinet.comptarzon\",\"canal\":\"tous\",\"numero\":12,\"emis\":\"2026-12-18T08:18:00.438Z\",\"expire\":\"2027-03-18T08:18:00.438Z\",\"version\":\"2.0.0\",\"nom\":\"JUDE-2.0.0.judemaj\",\"sha256\":\"d838f6f80c580b3422df53fef49cf853d26fca790ce7461af84b547ffcb72660\",\"taille\":264621380,\"url\":\"https://github.com/valentinproy-code/jude-versions/releases/download/v2.0.0/JUDE-2.0.0.judemaj\",\"notes\":\"Version 2.0\\n\\nElle intègre une actualisation automatique depuis le dossier de dépot et de sauvegarde de vigipaiement\\nL'actualisation par expressvitale doit être conservée\\nUne sauvegarde par clone du dossier vigipaiement est programmée\",\"versionMinimale\":\"1.0.40\",\"retirees\":[]}",
- "signature": "dp4rOJ6sKse9Ad2M6lXnT22IZU3cmvo8aXUQhXotAHuzpjxe+SoYhtv08GZdlQYrzon0JkBNACGlkiOnY/28Ag==",
+ "contenu": "{\"app\":\"fr.cabinet.comptarzon\",\"canal\":\"tous\",\"numero\":13,\"emis\":\"2026-12-18T10:58:19.034Z\",\"expire\":\"2027-03-18T10:58:19.034Z\",\"version\":\"2.1.0\",\"nom\":\"JUDE-2.1.0.judemaj\",\"sha256\":\"f6e227ef32a0463986b30d2bc6cf715f6b830d2958c3798e409370d2ae5b64f1\",\"taille\":264630484,\"url\":\"https://github.com/valentinproy-code/jude-versions/releases/download/v2.1.0/JUDE-2.1.0.judemaj\",\"notes\":\"Mise à jour corrective\\nMise à jour graphique\",\"versionMinimale\":\"1.0.40\",\"retirees\":[]}",
+ "signature": "zjFu+yvTDeF5z7JcXdR9pTwyS83ZKpm6Uxof29dho64Ibrqf4Q62De2z3Jydrvf0IVBYqVMZ4XTo5Zyu8J5KCw==",
  "cle": "C642 E22A 2E77 CAA1"
 }
