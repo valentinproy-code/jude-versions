@@ -1,6 +1,6 @@
 {
  "format": "jude-manifeste-1",
- "contenu": "{\"app\":\"fr.cabinet.comptarzon\",\"canal\":\"tous\",\"numero\":14,\"emis\":\"2026-12-18T13:53:04.150Z\",\"expire\":\"2027-03-18T13:53:04.150Z\",\"version\":\"2.1.1\",\"nom\":\"JUDE-2.1.1.judemaj\",\"sha256\":\"d98f2af12189234ec0e2965ce9faef7994146ab88cf6e45d9024d676ae04047a\",\"taille\":264632045,\"url\":\"https://github.com/valentinproy-code/jude-versions/releases/download/v2.1.1/JUDE-2.1.1.judemaj\",\"notes\":\"Amélioration mineure\",\"versionMinimale\":\"1.0.40\",\"retirees\":[]}",
- "signature": "wLDhSdqL/M1boZ3N2zRrEfxJNrm42TZk3dCuw1GbHjjvKcBehMgUa/e2PbhgJnKFR0d3JueNRce29EP6F60sAw==",
+ "contenu": "{\"app\":\"fr.cabinet.comptarzon\",\"canal\":\"tous\",\"numero\":15,\"emis\":\"2026-12-18T14:41:26.240Z\",\"expire\":\"2027-03-18T14:41:26.240Z\",\"version\":\"2.1.2\",\"nom\":\"JUDE-2.1.2.judemaj\",\"sha256\":\"f8d708c2b1fc15025dfad549837e9a838fc1b278f16426ae95823ce6acb71806\",\"taille\":264634894,\"url\":\"https://github.com/valentinproy-code/jude-versions/releases/download/v2.1.2/JUDE-2.1.2.judemaj\",\"notes\":\"Mise à jour sécurité\",\"versionMinimale\":\"1.0.40\",\"retirees\":[]}",
+ "signature": "UbxPFrELSF8oRET85tQ7g7Lq21MFm/K4nFUBwruXLV24dihO4ygTPBt8Mjm5v2gmbVGdjodvm/vNTdqH/5SNDQ==",
  "cle": "C642 E22A 2E77 CAA1"
 }
