@@ -1,6 +1,6 @@
 {
  "format": "jude-manifeste-1",
- "contenu": "{\"app\":\"fr.cabinet.comptarzon\",\"canal\":\"tous\",\"numero\":19,\"emis\":\"2026-12-18T17:04:50.238Z\",\"expire\":\"2027-03-18T17:04:50.238Z\",\"version\":\"2.2.1\",\"nom\":\"JUDE-2.2.1.judemaj\",\"sha256\":\"ae12b649f04cf692e1e1d2cad74b3541dc5de132ee1a6d7150f18acdc320d8bc\",\"taille\":264641060,\"url\":\"https://github.com/valentinproy-code/jude-versions/releases/download/v2.2.1/JUDE-2.2.1.judemaj\",\"notes\":\"Mise à jour graphique\",\"versionMinimale\":\"1.0.40\",\"retirees\":[]}",
- "signature": "DKMxz762v7XlVJ/ksfr1Z3y4RgxFGVj5ACJX0oXBX++4WZk84jrVaRbxXequER3uJhB+tP3RY+EdL/9XN6u+BQ==",
+ "contenu": "{\"app\":\"fr.cabinet.comptarzon\",\"canal\":\"tous\",\"numero\":20,\"emis\":\"2026-12-18T18:38:54.126Z\",\"expire\":\"2027-03-18T18:38:54.126Z\",\"version\":\"2.2.2\",\"nom\":\"JUDE-2.2.2.judemaj\",\"sha256\":\"702ec6a61d066019fe4c575fd7d66ab31b7231406e49aebe51bbade992805134\",\"taille\":265898465,\"url\":\"https://github.com/valentinproy-code/jude-versions/releases/download/v2.2.2/JUDE-2.2.2.judemaj\",\"notes\":\"Nouvelle page Aide : une recherche, des fiches par rubrique avec un bouton \\\"Y aller\\\", et le guide de première utilisation intégré, étape par étape, avec les étapes déjà faites cochées. Le guide est mis à jour (connexion Vigipaiement, dossier de dépôt, menu personnalisable) et téléchargeable en PDF depuis l'Aide.\",\"versionMinimale\":\"1.0.40\",\"retirees\":[]}",
+ "signature": "bisUW3nl+8RHtVSAnT5ED+Ds9FY/1zGudpXuBOQspFjIK284Al40sXpajvloOCdT4hou+O91nvmg3AOsdt4YCA==",
  "cle": "C642 E22A 2E77 CAA1"
 }
