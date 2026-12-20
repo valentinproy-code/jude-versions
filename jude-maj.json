@@ -1,6 +1,6 @@
 {
  "format": "jude-manifeste-1",
- "contenu": "{\"app\":\"fr.cabinet.comptarzon\",\"canal\":\"tous\",\"numero\":20,\"emis\":\"2026-12-18T18:38:54.126Z\",\"expire\":\"2027-03-18T18:38:54.126Z\",\"version\":\"2.2.2\",\"nom\":\"JUDE-2.2.2.judemaj\",\"sha256\":\"702ec6a61d066019fe4c575fd7d66ab31b7231406e49aebe51bbade992805134\",\"taille\":265898465,\"url\":\"https://github.com/valentinproy-code/jude-versions/releases/download/v2.2.2/JUDE-2.2.2.judemaj\",\"notes\":\"Nouvelle page Aide : une recherche, des fiches par rubrique avec un bouton \\\"Y aller\\\", et le guide de première utilisation intégré, étape par étape, avec les étapes déjà faites cochées. Le guide est mis à jour (connexion Vigipaiement, dossier de dépôt, menu personnalisable) et téléchargeable en PDF depuis l'Aide.\",\"versionMinimale\":\"1.0.40\",\"retirees\":[]}",
- "signature": "bisUW3nl+8RHtVSAnT5ED+Ds9FY/1zGudpXuBOQspFjIK284Al40sXpajvloOCdT4hou+O91nvmg3AOsdt4YCA==",
+ "contenu": "{\"app\":\"fr.cabinet.comptarzon\",\"canal\":\"tous\",\"numero\":21,\"emis\":\"2026-12-20T15:17:31.035Z\",\"expire\":\"2027-03-20T15:17:31.035Z\",\"version\":\"2.3.0\",\"nom\":\"JUDE-2.3.0.judemaj\",\"sha256\":\"e2ae4dec56e443691394bc7af9857ef1fc061316e9645c29c0c6535217885a9b\",\"taille\":265903238,\"url\":\"https://github.com/valentinproy-code/jude-versions/releases/download/v2.3.0/JUDE-2.3.0.judemaj\",\"notes\":\"Mise à jour dépenses\",\"versionMinimale\":\"1.0.40\",\"retirees\":[]}",
+ "signature": "+U3AJyGYlq3zhtZu/v/l/luXe99iw22ALRshLXIsgIJ+r4umOu/VNvOc+LVPtlCYqSktdLfvEQ5XaCoffYVtCw==",
  "cle": "C642 E22A 2E77 CAA1"
 }
