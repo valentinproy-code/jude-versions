@@ -1,6 +1,6 @@
 {
  "format": "jude-manifeste-1",
- "contenu": "{\"app\":\"fr.cabinet.comptarzon\",\"canal\":\"tous\",\"numero\":21,\"emis\":\"2026-12-20T15:17:31.035Z\",\"expire\":\"2027-03-20T15:17:31.035Z\",\"version\":\"2.3.0\",\"nom\":\"JUDE-2.3.0.judemaj\",\"sha256\":\"e2ae4dec56e443691394bc7af9857ef1fc061316e9645c29c0c6535217885a9b\",\"taille\":265903238,\"url\":\"https://github.com/valentinproy-code/jude-versions/releases/download/v2.3.0/JUDE-2.3.0.judemaj\",\"notes\":\"Mise à jour dépenses\",\"versionMinimale\":\"1.0.40\",\"retirees\":[]}",
- "signature": "+U3AJyGYlq3zhtZu/v/l/luXe99iw22ALRshLXIsgIJ+r4umOu/VNvOc+LVPtlCYqSktdLfvEQ5XaCoffYVtCw==",
+ "contenu": "{\"app\":\"fr.cabinet.comptarzon\",\"canal\":\"tous\",\"numero\":22,\"emis\":\"2026-12-23T08:58:24.766Z\",\"expire\":\"2027-03-23T08:58:24.766Z\",\"version\":\"2.3.1\",\"nom\":\"JUDE-2.3.1.judemaj\",\"sha256\":\"26d1b449b496284e36af93486dd7b3fad4d7ebaf7d8e711178cb1f126a7a426b\",\"taille\":265913206,\"url\":\"https://github.com/valentinproy-code/jude-versions/releases/download/v2.3.1/JUDE-2.3.1.judemaj\",\"notes\":\"plugin streamdeck\",\"versionMinimale\":\"1.0.40\",\"retirees\":[]}",
+ "signature": "RfshXX0X9sPpKf3qclmZAnn8f/MmpljkDV6xOFC61gtZ8wyEGqKbAa9qrwPP5cV3pY4cVzIpNyiSQGvjI5WqAA==",
  "cle": "C642 E22A 2E77 CAA1"
 }
